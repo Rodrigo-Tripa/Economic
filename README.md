@@ -1,464 +1,582 @@
-&#x20;\<div align="center">
+````markdown
+<div align="center">
 
-\<img src="./project_banner.png" alt="Economic Research Lab — Project Banner" width="100%">
+<img src="./project_banner.png" alt="Economic Research Lab — Where Economic Theory Meets Data" width="100%">
 
-\<br>
+<br>
 
-\<img src="[https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=850&lines=ECONOMIC+RESEARCH;QUANTITATIVE+ANALYSIS;ECONOMETRICS;COMPUTATIONAL+ECONOMICS;ECONOMIC+HISTORY;DATA-DRIVEN+RESEARCH](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono\&weight=600\&size=16\&duration=2800\&pause=1000\&color=FFFFFF\&center=true\&vCenter=true\&width=850\&lines=ECONOMIC+RESEARCH;QUANTITATIVE+ANALYSIS;ECONOMETRICS;COMPUTATIONAL+ECONOMICS;ECONOMIC+HISTORY;DATA-DRIVEN+RESEARCH)" alt="Research areas animation">
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=ECONOMIC+RESEARCH;QUANTITATIVE+ANALYSIS;ECONOMETRICS;COMPUTATIONAL+ECONOMICS;ECONOMIC+HISTORY;DATA-DRIVEN+RESEARCH" alt="Typing animation">
 
-\<br>
+<br>
 
 `INDEPENDENT RESEARCH` · `ECONOMICS` · `QUANTITATIVE METHODS` · `COMPUTATIONAL ANALYSIS`
 
-\<br>\<br>
+<br><br>
 
+[![Repository](https://img.shields.io/badge/REPOSITORY-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rodrigo-Tripa/Economic)
+[![Research](https://img.shields.io/badge/RESEARCH-000000?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/Rodrigo-Tripa/Economic)
+[![Economics](https://img.shields.io/badge/ECONOMICS-000000?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://github.com/Rodrigo-Tripa/Economic)
 
-
-
-\
-
-
-\<br>
-
-# ECONOMIC RESEARCH LAB
-
-### Where Economic Theory Meets Data.
-
-**An independent research initiative dedicated to economic investigation, quantitative analysis, and computational research.**
-
-\<br>
-
-`THEORY` · `EVIDENCE` · `MATHEMATICS` · `STATISTICS` · `COMPUTATION`
-
-\</div>
+</div>
 
 ---
+
+<table>
+<tr>
+<td width="72%" valign="top">
 
 # ABOUT
 
-The **Economic Research Lab (ERL)** is an independent research initiative dedicated to the investigation of economic phenomena through theoretical, empirical, quantitative, and computational approaches.
+Economic Research Lab (ERL) is an independent research initiative dedicated to the scientific study of economic phenomena.
 
-The project aims to produce original research across multiple economic disciplines, combining economic theory with mathematical modelling, statistical analysis, historical investigation, and computational methods.
+The project explores economic theory, quantitative methods, statistical analysis, empirical research and computational tools to investigate how economies function and evolve.
 
-Economics is the central research discipline. Mathematics, Statistics, Computer Science, Data Science, History, Political Science, and other relevant fields provide complementary perspectives and methodological foundations.
+Its research scope extends across multiple economic disciplines, including Macroeconomics, Microeconomics, Econometrics, International Economics, Computational Economics and Economic History.
 
-The ERL is built around a simple principle:
+Mathematics, Statistics, Computer Science and Data Science provide complementary theoretical and methodological foundations.
 
-> Economic research should connect theoretical reasoning with empirical evidence.
+The objective is to develop original research, analytical models, technical reports and scientific publications through a structured and transparent research process.
 
-Its activities prioritize scientific integrity, methodological transparency, reproducibility, and critical evaluation.
+ERL begins with Portugal as an initial research focus, while maintaining an international perspective.
+
+</td>
+
+<td width="28%" align="center" valign="middle">
+
+<br>
+
+![Economics](https://img.shields.io/badge/ECONOMICS-000000?style=for-the-badge)
+<br><br>
+![Research](https://img.shields.io/badge/RESEARCH-000000?style=for-the-badge)
+<br><br>
+![Statistics](https://img.shields.io/badge/STATISTICS-000000?style=for-the-badge)
+<br><br>
+![Computation](https://img.shields.io/badge/COMPUTATION-000000?style=for-the-badge)
+
+</td>
+</tr>
+</table>
 
 ---
 
-# RESEARCH / STATUS
+# SYSTEM / STATUS
 
 ```text
-┌──────────────────────────────────────────────────────────────────┐
-│                                                                  │
-│  PROJECT       ECONOMIC RESEARCH LAB                             │
-│  ACRONYM       ERL                                               │
-│  TYPE          INDEPENDENT RESEARCH INITIATIVE                   │
-│  DOMAIN        ECONOMICS                                         │
-│  SCOPE         MULTIDISCIPLINARY                                  │
-│  APPROACH      ACADEMIC / SCIENTIFIC / COMPUTATIONAL              │
-│  GEOGRAPHY     PORTUGAL → INTERNATIONAL                           │
-│  ESTABLISHED   2026                                              │
-│  STATUS        FOUNDATIONAL PHASE                                │
-│                                                                  │
-└──────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│  IDENTITY       ECONOMIC RESEARCH LAB                         │
+│  CLASSIFICATION INDEPENDENT RESEARCH INITIATIVE              │
+│  DOMAIN         ECONOMICS / INTERDISCIPLINARY RESEARCH       │
+│  APPROACH       THEORY / DATA / QUANTITATIVE METHODS         │
+│  SCOPE          ECONOMICS / MATHEMATICS / COMPUTATION        │
+│  GEOGRAPHY      PORTUGAL / INTERNATIONAL                     │
+│  ESTABLISHED    2026                                          │
+│  STATUS         FOUNDATIONAL PHASE                            │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
 # RESEARCH OBJECTIVES
 
-|  ID  | OBJECTIVE               | DESCRIPTION                                                                 |
-| :--: | ----------------------- | --------------------------------------------------------------------------- |
-| `01` | Economic Research       | Investigate economic phenomena and real-world economic problems.            |
-| `02` | Quantitative Analysis   | Apply mathematical and statistical methods to economic questions.           |
-| `03` | Computational Research  | Develop analytical tools, models, and economic simulations.                 |
-| `04` | Scientific Production   | Produce research papers, technical reports, and methodological studies.     |
-| `05` | Knowledge Dissemination | Communicate research findings through structured scientific documentation.  |
-| `06` | Academic Development    | Encourage critical evaluation and opportunities for academic collaboration. |
-
-The ERL measures research quality through the relevance of its questions, the validity of its methods, and the strength of its conclusions — not simply through the quantity of publications, code, or visualizations produced.
+| Area | Objective |
+| ------------------------ | ---------------------------------------------- |
+| Economic Research | Investigate real-world economic phenomena |
+| Quantitative Analysis | Apply mathematical and statistical methods |
+| Empirical Research | Study economic evidence through reliable data |
+| Computational Research | Develop models, simulations and analytical tools |
+| Scientific Production | Produce research papers and technical reports |
+| Academic Development | Encourage external review and academic collaboration |
 
 ---
 
 # RESEARCH DOMAINS
 
-The project encompasses seven interconnected research areas. These represent the scientific scope of the ERL rather than separate administrative departments.
+<table>
+<tr>
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<td width="50%" valign="top">
 
-### ERL-01 / MACROECONOMICS
+## 01 — MACROECONOMICS
 
-The study of national and international economic systems, aggregate economic performance, and macroeconomic policy.
+`ECONOMIC GROWTH` · `INFLATION` · `POLICY`
 
-`GDP` · `INFLATION` · `UNEMPLOYMENT`
-`ECONOMIC GROWTH` · `PUBLIC DEBT`
-`MONETARY POLICY` · `FISCAL POLICY`
+Study of national and international economic systems, aggregate indicators and macroeconomic behaviour.
 
-\</td>
-\<td width="50%" valign="top">
+**Research topics**
 
-### ERL-02 / MICROECONOMICS
+* Gross Domestic Product (GDP)
+* Inflation and purchasing power
+* Unemployment and labour markets
+* Public debt and fiscal policy
+* Monetary policy
+* Economic growth
 
-The study of individual economic agents, decision-making processes, market mechanisms, and resource allocation.
+</td>
 
-`SUPPLY & DEMAND` · `ELASTICITY`
-`CONSUMER BEHAVIOUR` · `FIRMS`
-`COMPETITION` · `MARKET STRUCTURES`
+<td width="50%" valign="top">
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+## 02 — MICROECONOMICS
 
-### ERL-03 / ECONOMETRICS & QUANTITATIVE RESEARCH
+`MARKETS` · `CONSUMERS` · `FIRMS`
 
-The application of mathematical and statistical methods to economic data, relationships, and hypotheses.
+Study of individual economic agents, decision-making processes and market mechanisms.
 
-`REGRESSION` · `TIME SERIES`
-`STATISTICAL INFERENCE` · `CAUSALITY`
-`FORECASTING` · `QUANTITATIVE MODELS`
+**Research topics**
 
-\</td>
-\<td width="50%" valign="top">
+* Supply and demand
+* Consumer behaviour
+* Production and costs
+* Market structures
+* Competition and pricing
+* Economic incentives
 
-### ERL-04 / INTERNATIONAL & DEVELOPMENT ECONOMICS
+</td>
 
-The investigation of international economic relationships and the factors influencing economic development.
+</tr>
 
-`INTERNATIONAL TRADE` · `GLOBALIZATION`
-`INEQUALITY` · `PRODUCTIVITY`
-`ECONOMIC INTEGRATION` · `DEVELOPMENT`
+<tr>
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+<td width="50%" valign="top">
 
-### ERL-05 / COMPUTATIONAL ECONOMICS
+## 03 — ECONOMETRICS & QUANTITATIVE RESEARCH
 
-The development and application of computational methods to investigate economic systems and model complex phenomena.
+`STATISTICS` · `REGRESSION` · `INFERENCE`
 
-`AGENT-BASED MODELS` · `SIMULATIONS`
-`DYNAMIC SYSTEMS` · `OPTIMIZATION`
-`COMPUTATIONAL ANALYSIS`
+Application of mathematical and statistical methods to economic questions and empirical evidence.
 
-\</td> \<td width="50%" valign="top">
+**Research topics**
 
-### ERL-06 / ECONOMIC HISTORY & POLITICAL ECONOMY
+* Regression analysis
+* Time-series analysis
+* Statistical inference
+* Correlation and causality
+* Hypothesis testing
+* Economic forecasting
 
-The investigation of economic systems through their historical, political, and institutional dimensions.
+</td>
 
-`ECONOMIC CRISES` · `INDUSTRIALIZATION`
-`INSTITUTIONS` · `PUBLIC POLICY`
-`POLITICAL ECONOMY` · `GEOPOLITICS`
+<td width="50%" valign="top">
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+## 04 — INTERNATIONAL & DEVELOPMENT ECONOMICS
 
-### ERL-07 / FINANCIAL & BUSINESS ECONOMICS
+`GLOBALIZATION` · `TRADE` · `DEVELOPMENT`
 
-The study of financial systems, investment decisions, business activity, and organizational economics.
+Study of international economic relations and the economic development of countries.
 
-`FINANCIAL MARKETS` · `INVESTMENT`
-`RISK` · `CORPORATE FINANCE`
-`ACCOUNTING` · `BUSINESS STRATEGY`
+**Research topics**
 
-\</td> \<td width="50%" valign="top" align="center">
+* International trade
+* Global economic integration
+* Economic inequality
+* Productivity differences
+* Development indicators
+* International competitiveness
 
-\<br>\<br>
+</td>
 
-**INTERCONNECTED RESEARCH**
+</tr>
 
-Individual investigations may combine several domains according to their research questions and methodological requirements.
+<tr>
 
-\<br>\<br>
+<td width="50%" valign="top">
 
-`MULTIDISCIPLINARY BY DESIGN`
+## 05 — COMPUTATIONAL ECONOMICS
 
-\</td>
-\</tr>
-\</table>
+`MODELLING` · `SIMULATION` · `COMPUTATION`
+
+Development and application of computational methods to investigate economic systems.
+
+**Research topics**
+
+* Computational economic models
+* Agent-based modelling
+* Market simulations
+* Dynamic systems
+* Numerical methods
+* Economic data processing
+
+</td>
+
+<td width="50%" valign="top">
+
+## 06 — ECONOMIC HISTORY & POLITICAL ECONOMY
+
+`HISTORY` · `INSTITUTIONS` · `POLITICS`
+
+Study of historical economic development and the relationship between political institutions and economic activity.
+
+**Research topics**
+
+* Historical economic crises
+* Industrialization
+* Economic institutions
+* Public policy
+* Political economy
+* Geopolitical influences
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+## 07 — FINANCIAL & BUSINESS ECONOMICS
+
+`FINANCE` · `INVESTMENT` · `BUSINESS`
+
+Study of financial decisions, business activity and financial systems.
+
+**Research topics**
+
+* Investment and risk
+* Financial markets
+* Corporate finance
+* Business economics
+* Accounting and financial analysis
+* Economic decision-making
+
+</td>
+
+<td width="50%" valign="top">
+
+## INTERDISCIPLINARY SCOPE
+
+`MATHEMATICS` · `DATA SCIENCE` · `COMPUTER SCIENCE`
+
+Supporting disciplines provide the analytical foundations required for rigorous economic research.
+
+**Complementary fields**
+
+* Applied Mathematics
+* Statistics
+* Computer Science
+* Data Science
+* History and Political Science
+* Geopolitics and Philosophy
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-# INTERDISCIPLINARY FRAMEWORK
+# RESEARCH FRAMEWORK
 
-Economics is the central discipline of the ERL, but meaningful economic research often requires methods and concepts from other scientific fields.
+Economic research requires more than the collection of data or the application of statistical models.
 
-| DISCIPLINE        | RESEARCH APPLICATION                                                 |
-| ----------------- | -------------------------------------------------------------------- |
-| Mathematics       | Mathematical modelling, optimization, and formal analysis.           |
-| Statistics        | Statistical inference, uncertainty, and empirical validation.        |
-| Computer Science  | Algorithms, computational models, and simulation systems.            |
-| Data Science      | Data processing, exploration, visualization, and analytical methods. |
-| History           | Historical context and long-term economic transformations.           |
-| Political Science | Political institutions, governance, and public policy.               |
-| Geopolitics       | International relations and their economic implications.             |
-| Philosophy        | Scientific reasoning, epistemology, and economic ethics.             |
-
-For example, an investigation into the economic impact of cybercrime could combine statistical analysis of incident data, computational data processing, and economic models to estimate financial costs and broader economic consequences.
-
-The purpose of interdisciplinary research is to strengthen economic investigation, not to introduce additional disciplines without methodological justification.
-
----
-
-# RESEARCH METHODOLOGY
-
-Research activities follow a structured scientific lifecycle, adapted to the nature of each investigation.
+Each investigation should follow a structured process, from the formulation of a research question to the interpretation and communication of results.
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│                     RESEARCH LIFECYCLE                        │
+│                    RESEARCH LIFECYCLE                         │
 ├──────────────────────────────────────────────────────────────┤
 │                                                              │
-│  01  PROBLEM IDENTIFICATION                                  │
-│      Define the economic phenomenon or research problem.    │
+│  [01] PROBLEM IDENTIFICATION                                  │
+│       Define the economic phenomenon                         │
 │                                                              │
-│  02  RESEARCH QUESTION & HYPOTHESES                          │
-│      Establish research questions and testable hypotheses.  │
+│  [02] RESEARCH QUESTION                                       │
+│       Formulate questions and testable hypotheses            │
 │                                                              │
-│  03  LITERATURE REVIEW                                       │
-│      Examine academic literature and existing evidence.     │
+│  [03] LITERATURE REVIEW                                       │
+│       Examine existing research and economic theory          │
 │                                                              │
-│  04  METHODOLOGICAL DESIGN                                   │
-│      Define variables, models, and analytical methods.      │
+│  [04] METHODOLOGICAL DESIGN                                   │
+│       Select variables, models and research methods          │
 │                                                              │
-│  05  DATA COLLECTION & PROCESSING                            │
-│      Obtain, validate, and document relevant datasets.      │
+│  [05] DATA COLLECTION                                         │
+│       Acquire, process and validate data                      │
 │                                                              │
-│  06  ANALYSIS & EXPERIMENTATION                              │
-│      Conduct empirical, statistical, or computational work. │
+│  [06] ANALYSIS & EXPERIMENTATION                              │
+│       Apply quantitative methods and test hypotheses         │
 │                                                              │
-│  07  RESULTS & DISCUSSION                                    │
-│      Interpret findings and evaluate limitations.           │
+│  [07] RESULTS & DISCUSSION                                    │
+│       Interpret findings and identify limitations            │
 │                                                              │
-│  08  DOCUMENTATION & DISSEMINATION                           │
-│      Prepare research outputs and supporting materials.    │
+│  [08] DOCUMENTATION & DISSEMINATION                           │
+│       Publish findings and make methods traceable            │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
 
-### Methodological Requirements
+**Methodological principle**
 
-- Distinguish correlation from causation.
-- Document data sources and transformations.
-- Identify assumptions and model limitations.
-- Apply appropriate statistical validation.
-- Report uncertainty where relevant.
-- Separate empirical findings from theoretical interpretation.
-- Avoid conclusions unsupported by available evidence.
+Correlation does not imply causation. Research must distinguish statistical association from causal relationships, identify model assumptions and communicate uncertainty and limitations.
 
 ---
 
 # SCIENTIFIC OUTPUTS
 
-The ERL aims to develop a structured body of scientific and technical research.
+<table>
+<tr>
 
-| IDENTIFIER | PUBLICATION          | PURPOSE                                                          |
-| :--------: | -------------------- | ---------------------------------------------------------------- |
-|  `ERL-RP`  | Research Paper       | Present a structured scientific investigation and its findings.  |
-|  `ERL-TR`  | Technical Report     | Document technical research, methods, and analytical results.    |
-|  `ERL-WP`  | Working Paper        | Present preliminary research and ongoing investigations.         |
-|  `ERL-DA`  | Data Analysis Report | Document economic dataset analysis and quantitative findings.    |
-|  `ERL-MN`  | Methodological Note  | Explain research methods, statistical techniques, and models.    |
-|  `ERL-CM`  | Computational Model  | Document computational models, simulations, and implementations. |
+<td width="50%" valign="top">
 
-Additional research outputs may include datasets, software, analytical tools, scientific visualizations, and technical documentation.
+### RESEARCH PAPERS
 
-Each formal publication should identify its title, authorship, publication date, version, references, methodology, and relevant limitations.
+`ERL-RP`
+
+Complete investigations presenting research questions, methodology, empirical evidence, results and discussion.
+
+### TECHNICAL REPORTS
+
+`ERL-TR`
+
+Technical documentation of quantitative analysis, statistical procedures, models and research findings.
+
+### WORKING PAPERS
+
+`ERL-WP`
+
+Preliminary research documents intended for discussion, development and critical evaluation.
+
+</td>
+
+<td width="50%" valign="top">
+
+### DATA ANALYSIS REPORTS
+
+`ERL-DA`
+
+Structured analyses of economic datasets, indicators and statistical relationships.
+
+### METHODOLOGICAL NOTES
+
+`ERL-MN`
+
+Documentation explaining research methods, mathematical procedures, assumptions and analytical decisions.
+
+### COMPUTATIONAL MODELS
+
+`ERL-CM`
+
+Models, simulations, datasets, visualizations and software developed to support economic research.
+
+</td>
+
+</tr>
+</table>
 
 ---
 
 # SCIENTIFIC STANDARDS
 
-The credibility of the ERL depends on the quality and integrity of its research.
+| Principle | Application |
+| ---------------- | ------------------------------------------------ |
+| Reproducibility | Research procedures should be independently reproducible |
+| Traceability | Data, sources and transformations must be identifiable |
+| Transparency | Methods, assumptions and limitations must be documented |
+| Validation | Models and results should be tested appropriately |
+| Documentation | Research processes and outputs must be documented |
+| Integrity | Evidence must not be manipulated to support hypotheses |
+| Critical Review | Findings should remain open to external evaluation |
 
-| PRINCIPLE           | STANDARD                                                                         |
-| ------------------- | -------------------------------------------------------------------------------- |
-| Reproducibility     | Research procedures and results should be reproducible whenever possible.        |
-| Traceability        | Sources, datasets, and analytical procedures must be identifiable.               |
-| Transparency        | Methodologies, assumptions, and limitations must be documented.                  |
-| Validation          | Models, calculations, and findings should undergo appropriate testing.           |
-| Documentation       | Scientific and technical processes must be adequately documented.                |
-| Integrity           | Data and findings must not be manipulated to support predetermined conclusions.  |
-| Critical Evaluation | Results should be examined objectively, including contradictory evidence.        |
-| Attribution         | Sources, authors, datasets, and external contributions must receive recognition. |
-
-The ERL is an independent research initiative. Its outputs should not be confused with formally accredited academic work or peer-reviewed publications unless such evaluation has actually taken place.
+ERL is an independent research initiative. Its outputs should not be presented as accredited institutional research or peer-reviewed publications unless those conditions have actually been met.
 
 ---
 
-# GEOGRAPHIC SCOPE
+# INTERDISCIPLINARY FRAMEWORK
 
-The initial geographic focus is **Portugal**, providing a concrete starting point for economic investigation.
+<table>
+<tr>
 
-The research scope is not restricted to national boundaries. International comparisons and broader economic perspectives may be incorporated whenever they contribute to the research objectives.
+<td width="50%" valign="top">
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+### ECONOMICS
 
-### INITIAL FOCUS
+`CORE DISCIPLINE`
 
-`PORTUGAL`
+Economic theory, markets, institutions, economic behaviour and policy.
 
-- National economic development
-- Productivity and wages
-- Inflation and purchasing power
-- Labour market
-- Public debt
-- Regional inequalities
-- International trade
+### MATHEMATICS
 
-\</td>
-\<td width="50%" valign="top">
+`MODELLING`
 
-### BROADER PERSPECTIVE
+Optimization, calculus, mathematical modelling and numerical methods.
 
-`EUROPE` · `INTERNATIONAL`
+### STATISTICS
 
-- European economic integration
-- Comparative economic systems
-- International trade
-- Global economic trends
-- Economic development
-- International inequalities
+`INFERENCE`
 
-\</td>
-\</tr>
-\</table>
+Probability, statistical inference, regression and uncertainty analysis.
 
-Portugal is the starting point, not the limit of the research.
+### COMPUTER SCIENCE
+
+`COMPUTATION`
+
+Algorithms, programming, simulation and computational methods.
+
+</td>
+
+<td width="50%" valign="top">
+
+### DATA SCIENCE
+
+`DATA`
+
+Data collection, processing, visualization and analytical workflows.
+
+### HISTORY
+
+`CONTEXT`
+
+Historical development, economic cycles and institutional change.
+
+### POLITICAL SCIENCE
+
+`INSTITUTIONS`
+
+Political systems, public policy and institutional economics.
+
+### GEOPOLITICS
+
+`INTERNATIONAL SYSTEMS`
+
+International relations, strategic resources and global economic structures.
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-# TECHNOLOGY & RESEARCH TOOLS
+# CURRENT RESEARCH DIRECTION
 
-The ERL adopts a flexible technological approach. Tools and programming languages are selected according to the methodological requirements of each investigation.
+<table>
+<tr>
 
-Potential technologies include:
+<td width="50%" valign="top">
 
-
-
-
-\
-
-
-These are potential tools, not a mandatory or already-established technology stack.
-
-Methodological suitability takes precedence over technological preference.
-
----
-
-# INITIAL RESEARCH DIRECTION
-
-\<table>
-\<tr>
-\<td width="65%" valign="top">
-
-## Portuguese Economic Research Programme
+## PORTUGUESE ECONOMIC RESEARCH PROGRAMME
 
 `PROPOSED RESEARCH PROGRAMME`
 
-An empirical investigation into Portugal's economic structure, development, and contemporary economic challenges.
+An empirical study of Portugal's economic structure and development.
 
-**Research objective**
+The programme is intended to investigate the evolution of the Portuguese economy through quantitative analysis, economic theory and historical context.
 
-Study the evolution of the Portuguese economy, identify relevant economic trends, and investigate relationships between economic indicators.
+**Initial research topics**
 
-**Potential research topics**
+* GDP and economic growth
+* Productivity and wages
+* Inflation and purchasing power
+* Labour market
+* Public debt
+* Regional inequalities
+* International trade
 
-- GDP and economic growth
-- Productivity and wages
-- Inflation and purchasing power
-- Labour market dynamics
-- Public debt
-- Regional inequalities
-- International trade
+</td>
 
-**Potential data sources**
+<td width="50%" valign="top">
 
-INE · PORDATA · Banco de Portugal · Eurostat · World Bank
+## POTENTIAL DATA SOURCES
 
-\</td>
-\<td width="35%" align="center" valign="middle">
+`DATA INFRASTRUCTURE`
 
-\<br>
+Potential sources for future empirical investigations include:
 
-### PORTUGAL
+* Instituto Nacional de Estatística (INE)
+* PORDATA
+* Banco de Portugal
+* Eurostat
+* World Bank
 
-`INITIAL RESEARCH FOCUS`
+**Expected research output**
 
-\<br>\<br>
+A documented research report containing quantitative analysis, visualizations, methodological explanations and an economic discussion of the findings.
 
-**EMPIRICAL ECONOMIC ANALYSIS**
+</td>
 
-\<br>
+</tr>
+</table>
 
-`DATA`
-`MODELS`
-`EVIDENCE`
+---
 
-\</td> \</tr> \</table>
+# RESEARCH TOOLKIT
 
-The programme is a proposed starting direction. Its specific research questions, hypotheses, methodology, and scope will be defined before the investigation begins.
+The tools used by ERL will be selected according to the methodological requirements of each investigation.
+
+The following technologies represent potential tools for future research workflows, not a claim that every tool is already implemented or actively used.
+
+### Programming & Data Analysis
+
+![Python](https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-000000?style=for-the-badge&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Scientific Computing
+
+![Jupyter](https://img.shields.io/badge/JUPYTER-000000?style=for-the-badge&logo=jupyter&logoColor=white)
+![NumPy](https://img.shields.io/badge/NUMPY-000000?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/PANDAS-000000?style=for-the-badge&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SCIPY-000000?style=for-the-badge&logo=scipy&logoColor=white)
+
+### Visualization
+
+![Matplotlib](https://img.shields.io/badge/MATPLOTLIB-000000?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/PLOTLY-000000?style=for-the-badge&logo=plotly&logoColor=white)
+
+### Research Infrastructure
+
+![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 # DEVELOPMENT ROADMAP
 
-| PHASE                     | FOCUS                                                                | EXPECTED OUTCOME                   |
-| ------------------------- | -------------------------------------------------------------------- | ---------------------------------- |
-| `I` — Foundation          | Project identity, scientific standards, and documentation.           | Established research foundations.  |
-| `II` — Research           | Definition and execution of initial investigations.                  | First documented research outputs. |
-| `III` — Development       | Analytical tools, computational models, and research infrastructure. | Reusable research capabilities.    |
-| `IV` — Academic Expansion | External evaluation, collaboration, and dissemination.               | Expanded research activity.        |
+| Phase | Objective | Expected Direction |
+| ------------------------ | -------------------------------- | -------------------------------- |
+| I — Foundation | Establish project foundations | Identity, documentation and standards |
+| II — Research | Conduct the first investigation | First research paper |
+| III — Development | Develop computational capabilities | Analytical tools and economic models |
+| IV — Academic Expansion | Seek external evaluation and collaboration | Research dissemination and academic cooperation |
 
-The roadmap is indicative and evolves according to research priorities and available resources.
+The roadmap describes the intended development direction. It does not imply that these phases have already been completed.
 
 ---
 
 # CONTRIBUTING
 
-Contributions to the **Economic Research Lab** are welcome, including economic research, literature reviews, data analysis, statistical modelling, computational development, scientific documentation, testing, and technical improvements.
+Contributions to Economic Research Lab are welcome, including economic research, literature reviews, data analysis, statistical modelling, computational development, scientific documentation, testing, and technical improvements.
 
 All contributions must follow the project's scientific, technical, documentation, and attribution standards.
 
-Before contributing, please read the [Contributing Guidelines](CONTRIBUTING.md) for instructions, requirements, and submission procedures.
+Before contributing, please read the [Contributing Guidelines](./CONTRIBUTING.md) for instructions, requirements, and submission procedures.
 
-Thank you for helping improve the Economic Research Lab.
+Thank you for helping improve Economic Research Lab.
 
 ---
 
 # PROJECT DOCUMENTATION
 
-| DOCUMENT          | DESCRIPTION                                                 |
-| ----------------- | ----------------------------------------------------------- |
-| `README.md`       | Project overview, identity, research scope, and objectives. |
-| `CONTRIBUTING.md` | Contribution guidelines and submission requirements.        |
-| `LICENSE`         | Project licensing terms.                                    |
-| `NOTICE`          | Attribution and copyright notices, where applicable.        |
-
-Additional scientific, technical, and governance documentation will be introduced as the project develops.
+| File | Description |
+| ---------------- | ------------------------------------------------ |
+| `README.md` | Project overview, identity and research framework |
+| `LICENSE` | Project licensing terms |
+| `NOTICE` | Copyright, attribution and redistribution notices |
+| `CONTRIBUTING.md` | Contribution requirements and procedures |
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<br>
+`ECONOMIC RESEARCH LAB`
 
-# ECONOMIC RESEARCH LAB
+INDEPENDENT RESEARCH · ECONOMICS · QUANTITATIVE ANALYSIS · COMPUTATION
 
-### WHERE ECONOMIC THEORY MEETS DATA.
+<br><br>
 
-`INDEPENDENT RESEARCH` · `SCIENTIFIC INQUIRY` · `ECONOMIC ANALYSIS`
+*Where Economic Theory Meets Data.*
 
-\<br>
+<br>
 
-*Understanding economic systems through theory, evidence, and computation.*
+`EST. 2026`
 
-\<br>
-
-**EST. 2026**
-
-\</div>
+</div>
+````
