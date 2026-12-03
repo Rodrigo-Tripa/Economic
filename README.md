@@ -1,4 +1,3 @@
-````markdown
 <div align="center">
 
 <img src="./project_banner.png" alt="Economic Research Lab — Where Economic Theory Meets Data" width="100%">
@@ -579,4 +578,3 @@ INDEPENDENT RESEARCH · ECONOMICS · QUANTITATIVE ANALYSIS · COMPUTATION
 `EST. 2026`
 
 </div>
-````
