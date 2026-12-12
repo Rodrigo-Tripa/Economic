@@ -1,4 +1,5 @@
 import pytest
+import httpx
 from erl.data.eurostat_client import EurostatClient
 
 @pytest.mark.parametrize("url", ["https://example.com", "https://example.com/", "https://example.com///"])
@@ -49,3 +50,46 @@ def test_timeout_accepts_valid_values(time):
     result = client.timeout
 
     assert result == time
+
+@pytest.mark.parametrize("data_code", [123, None, True, [], {}, 12.5])
+def test_fetch_dataset_rejects_invalid_type(data_code):
+
+    with pytest.raises(TypeError):
+        client = EurostatClient("https://example.com")
+        data = client.fetch_dataset(data_code)
+        
+@pytest.mark.parametrize("data_code", ["../admin", "..", "dataset/test", "dataset\\test", "dataset?format=json", "dataset#section"])
+def test_fetch_dataset_rejects_invalid_type(data_code):
+
+    with pytest.raises(ValueError):
+        client = EurostatClient("https://example.com")
+        data = client.fetch_dataset(data_code)
+
+@pytest.mark.parametrize("data_code", ["", " ", "   ", "\t"])
+def test_fetch_dataset_rejects_empty_code(data_code):
+
+    with pytest.raises(ValueError):
+        client = EurostatClient("https://example.com")
+        data = client.fetch_dataset(data_code)
+
+def test_fetch_dataset_returns_json():
+
+    def handler(request):
+        return httpx.Response(
+            200,
+            json={"dataset": "nama_10_gdp",
+                  "country": "PT"
+                  } 
+        )
+
+    transport = httpx.MockTransport(handler)
+
+    eurostat_client = EurostatClient("https://example.com/", timeout=30, transport=transport)
+
+    data = eurostat_client.fetch_dataset("nama_10_gdp", {"geo": "PT", "unit": "CP_MEUR"})
+
+    assert data == {"dataset": "nama_10_gdp",
+                    "country": "PT"
+                   }
+
+    eurostat_client.close()

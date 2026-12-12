@@ -3,7 +3,7 @@ from urllib.parse import urljoin, urlparse
 
 
 class EurostatClient:
-    def __init__(self, base_url, timeout=30):
+    def __init__(self, base_url, timeout=30, transport=None):
 
         # Validate base_url
         if not isinstance(base_url, str):
@@ -31,10 +31,11 @@ class EurostatClient:
         if timeout <= 0:
             raise ValueError("timeout must be greater than zero")
 
+
         self.timeout = timeout
 
         # Initialize HTTP client
-        self.client = httpx.Client(timeout=self.timeout)
+        self.client = httpx.Client(timeout=self.timeout, transport=transport)
 
     def close(self):
         self.client.close()
