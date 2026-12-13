@@ -59,7 +59,7 @@ def test_fetch_dataset_rejects_invalid_type(data_code):
         data = client.fetch_dataset(data_code)
         
 @pytest.mark.parametrize("data_code", ["../admin", "..", "dataset/test", "dataset\\test", "dataset?format=json", "dataset#section"])
-def test_fetch_dataset_rejects_invalid_type(data_code):
+def test_fetch_dataset_rejects_invalid_value(data_code):
 
     with pytest.raises(ValueError):
         client = EurostatClient("https://example.com")
@@ -93,3 +93,33 @@ def test_fetch_dataset_returns_json():
                    }
 
     eurostat_client.close()
+
+
+def test_fetch_dataset_raises_http_status_error():
+
+    def handler(request):
+        return httpx.Response(
+            404,
+            json={"error": "Dataset not found"}
+        )
+
+    transport = httpx.MockTransport(handler)
+
+    eurostat_client = EurostatClient(
+        "https://example.com/",
+        timeout=30,
+        transport=transport
+    )
+
+    with pytest.raises(httpx.HTTPStatusError):
+        eurostat_client.fetch_dataset("invalid_dataset")
+
+    eurostat_client.close()
+
+
+def test_context_manager_closes_client():
+
+    with EurostatClient("https://example.com/") as client:
+        assert not client.client.is_closed
+
+    assert client.client.is_closed
