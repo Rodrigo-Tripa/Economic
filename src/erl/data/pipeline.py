@@ -1,6 +1,3 @@
-from erl.data.eurostat_client import EurostatClient
-from erl.data.storage import Storage
-
 class DataPipeline:
     def __init__(self, eurostat_client, storage):
 
