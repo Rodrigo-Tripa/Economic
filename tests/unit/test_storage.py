@@ -34,6 +34,32 @@ def test_prepare_directory_nested(tmp_path):
     assert storage.base_dir.is_dir(), "Nested directories were not created"
 
 
+def test_get_file_path(tmp_path):
+
+    storage = Storage(tmp_path / "eurostat")
+
+    result = storage.get_file_path("data.json")
+
+    assert result == storage.base_dir / "data.json", "File path is incorrect"
+
+
+def test_get_file_path_invalid_type(tmp_path):
+
+    storage = Storage(tmp_path / "eurostat")
+
+    with pytest.raises(TypeError):
+        storage.get_file_path(123)
+
+
+@pytest.mark.parametrize("filename", ["", " ", "../data.json", "folder/data.json", "folder\\data.json", ".", ".."])
+def test_get_file_path_invalid_filename(tmp_path, filename):
+
+    storage = Storage(tmp_path / "eurostat")
+
+    with pytest.raises(ValueError):
+        storage.get_file_path(filename)
+
+
 def test_save_json(tmp_path):
 
     storage = Storage(tmp_path / "eurostat")
