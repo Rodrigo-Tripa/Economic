@@ -29,4 +29,5 @@ Thumbs.db
 
 # Others
 
+data/raw/eurostat/*
 TESTS
