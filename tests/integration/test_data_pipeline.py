@@ -1,4 +1,3 @@
-
 import httpx
 from erl.data.eurostat_client import EurostatClient
 from erl.data.storage import Storage
