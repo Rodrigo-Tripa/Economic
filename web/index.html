@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Economic Research Lab - Economic data research platform."
+    >
+
+    <title>Economic Research Lab</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+    <script src="./js/app.js" defer></script>
+</head>
+<body>
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">ERL</div>
+                <div class="brand-info">
+                    <h1>Economic Research Lab</h1>
+                    <span>Research Platform</span>
+                </div>
+            </div>
+
+            <nav class="navigation">
+                <span class="nav-label">WORKSPACE</span>
+
+                <a href="#" class="nav-item active">
+                    <span class="nav-icon">⌂</span>
+                    Dashboard
+                </a>
+
+                <a href="#dataset-section" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    Data Explorer
+                </a>
+
+                <a href="#results-section" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    Results
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="connection-indicator">
+                    <span class="connection-dot"></span>
+                    <span>Local environment</span>
+                </div>
+
+                <span class="version">ERL v0.1.0</span>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <span class="breadcrumb">Workspace / Dashboard</span>
+                    <h2>Economic Data Explorer</h2>
+                </div>
+
+                <div class="topbar-status">
+                    <span class="status-dot"></span>
+                    API interface
+                </div>
+            </header>
+
+            <section class="welcome-section">
+                <div>
+                    <span class="section-eyebrow">RESEARCH ENVIRONMENT</span>
+                    <h2>Explore economic data.</h2>
+                    <p>
+                        Retrieve statistical datasets from Eurostat
+                        and inspect the underlying data.
+                    </p>
+                </div>
+
+                <div class="welcome-decoration">
+                    <span>ERL</span>
+                </div>
+            </section>
+
+            <section class="workspace-grid">
+
+                <div class="panel dataset-panel" id="dataset-section">
+                    <div class="panel-header">
+                        <div>
+                            <span class="section-eyebrow">DATA ACQUISITION</span>
+                            <h3>Dataset configuration</h3>
+                        </div>
+
+                        <span class="panel-number">01</span>
+                    </div>
+
+                    <form id="dataset-form">
+
+                        <div class="form-group">
+                            <label for="dataset-code">Dataset code</label>
+
+                            <input
+                                type="text"
+                                id="dataset-code"
+                                name="dataset_code"
+                                list="dataset-catalog"
+                                placeholder="prc_hicp_midx"
+                                value="prc_hicp_midx"
+                                required
+                            >
+                            <datalist id="dataset-catalog"></datalist>
+
+                            <span class="field-description">
+                                Eurostat dataset identifier.
+                            </span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="geo">Geographical areas</label>
+                            <input
+                                type="text"
+                                id="geo"
+                                name="geo"
+                                value="PT"
+                                placeholder="PT, ES, FR"
+                                required
+                            >
+                            <span class="field-description">
+                                Use Eurostat country codes, separated by commas.
+                            </span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="period-start">Start period</label>
+                                <input type="text" id="period-start" placeholder="2020">
+                            </div>
+                            <div class="form-group">
+                                <label for="period-end">End period</label>
+                                <input type="text" id="period-end" placeholder="2025">
+                            </div>
+                        </div>
+
+                        <section id="dimension-filters" class="dimension-filters" hidden aria-live="polite">
+                            <div class="dimension-filter-heading">
+                                <div>
+                                    <span class="section-eyebrow">DATASET DIMENSIONS</span>
+                                    <h4>Choose what to compare</h4>
+                                </div>
+                                <span id="dimension-filter-count" class="field-description"></span>
+                            </div>
+                            <p class="field-description">
+                                These options come from this dataset's Eurostat metadata. Selections apply to the table, chart, and downloads.
+                            </p>
+                            <div id="dimension-filter-list" class="dimension-filter-list"></div>
+                        </section>
+
+                        <details class="advanced-params">
+                            <summary>Advanced Eurostat parameters</summary>
+                            <label for="extra-params">
+                                Additional parameters
+                                <span class="optional-label">OPTIONAL</span>
+                            </label>
+
+                            <textarea
+                                id="extra-params"
+                                name="extra_params"
+                                rows="4"
+                                placeholder="key=value"
+                            ></textarea>
+
+                            <span class="field-description">
+                                One parameter per line, using key=value.
+                            </span>
+                        </details>
+
+                        <div class="form-actions">
+                            <button
+                                type="reset"
+                                class="button button-secondary"
+                                id="reset-button"
+                            >
+                                Reset
+                            </button>
+
+                            <button
+                                type="submit"
+                                class="button button-primary"
+                                id="submit-button"
+                            >
+                                <span>Retrieve dataset</span>
+                                <span class="button-arrow">→</span>
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+
+                <div class="panel information-panel">
+                    <div class="panel-header">
+                        <div>
+                            <span class="section-eyebrow">SYSTEM INFORMATION</span>
+                            <h3>Research environment</h3>
+                        </div>
+                    </div>
+
+                    <div class="information-item">
+                        <span class="information-label">Data provider</span>
+                        <strong>Eurostat</strong>
+                    </div>
+
+                    <div class="information-item">
+                        <span class="information-label">Backend</span>
+                        <strong>FastAPI</strong>
+                    </div>
+
+                    <div class="information-item">
+                        <span class="information-label">HTTP client</span>
+                        <strong>HTTPX</strong>
+                    </div>
+
+                    <div class="information-item">
+                        <span class="information-label">Data storage</span>
+                        <strong>JSON</strong>
+                    </div>
+
+                    <div class="information-note">
+                        <span class="note-icon">i</span>
+                        <p>
+                            Queries are processed by the ERL backend.
+                            The frontend does not communicate directly
+                            with Eurostat.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="panel results-panel" id="results-section">
+
+                <div class="panel-header">
+                    <div>
+                        <span class="section-eyebrow">DATA OUTPUT</span>
+                        <h3>Query results</h3>
+                    </div>
+
+                    <div class="result-actions">
+                        <span id="result-status" class="status-label">
+                            Waiting for query
+                        </span>
+
+                        <button type="button" id="copy-button" class="button button-secondary button-small" disabled>Copy JSON</button>
+                    </div>
+                </div>
+
+                <div class="result-metadata" id="result-metadata">
+                    No dataset retrieved yet.
+                </div>
+
+                <div class="view-toolbar">
+                    <div class="view-tabs" role="tablist">
+                        <button type="button" class="view-tab active" data-view="table">Table</button>
+                        <button type="button" class="view-tab" data-view="chart">Chart</button>
+                        <button type="button" class="view-tab" data-view="json">JSON</button>
+                    </div>
+                    <div class="chart-controls" id="chart-controls" hidden>
+                        <select id="chart-type" aria-label="Chart type">
+                            <option value="line">Line</option>
+                            <option value="bar">Column</option>
+                            <option value="horizontalBar">Horizontal bar</option>
+                            <option value="area">Area</option>
+                        </select>
+                        <label class="chart-dimension-label" for="chart-x-dimension">Horizontal axis</label>
+                        <select id="chart-x-dimension" aria-label="Horizontal axis"></select>
+                        <label class="chart-dimension-label" for="chart-series-dimension">Compare by</label>
+                        <select id="chart-series-dimension" aria-label="Compare by"></select>
+                    </div>
+                    <div class="export-actions" id="export-actions" hidden>
+                        <a id="export-csv" class="button button-secondary button-small" download>CSV</a>
+                        <a id="export-xlsx" class="button button-secondary button-small" download>XLSX</a>
+                        <a id="export-json" class="button button-secondary button-small" download>JSON</a>
+                    </div>
+                </div>
+
+                <div id="table-view" class="table-view">
+                    <div class="table-search-row">
+                        <input type="search" id="table-search" placeholder="Search results">
+                        <span id="table-count"></span>
+                    </div>
+                    <div class="table-scroll">
+                        <table id="results-table">
+                            <thead></thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                    <div class="table-pagination">
+                        <button type="button" id="table-previous" class="button button-secondary button-small">Previous</button>
+                        <span id="table-page"></span>
+                        <button type="button" id="table-next" class="button button-secondary button-small">Next</button>
+                    </div>
+                </div>
+
+                <div id="chart-view" class="chart-view" hidden>
+                    <p id="chart-message" class="chart-message" role="status"></p>
+                    <canvas id="results-chart"></canvas>
+                    <button type="button" id="download-chart" class="button button-secondary button-small">Download PNG</button>
+                </div>
+
+                <pre id="result-output" class="result-output" hidden><code>Waiting for dataset retrieval...
+
+Configure a dataset above and click "Retrieve dataset" to begin.</code></pre>
+
+            </section>
+
+            <footer class="footer">
+                <span>Economic Research Lab</span>
+                <span>Independent economic research and quantitative analysis.</span>
+            </footer>
+
+        </main>
+    </div>
+</body>
+</html>

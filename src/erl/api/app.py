@@ -1,11 +1,12 @@
-from fastapi import FastAPI
+from pathlib import Path
 
-from erl.api.config import (
-    API_DESCRIPTION,
-    API_TITLE,
-    API_VERSION
-)
+from fastapi import FastAPI
+from fastapi.staticfiles import StaticFiles
+
+from erl.api.config import API_DESCRIPTION, API_TITLE, API_VERSION
 from erl.api.routes.datasets import router as datasets_router
+
+WEB_DIR = Path(__file__).resolve().parents[3] / "web"
 
 
 app = FastAPI(
@@ -31,3 +32,10 @@ def health():
     return {
         "status": "healthy"
     }
+
+
+app.mount(
+    "/app",
+    StaticFiles(directory=WEB_DIR, html=True),
+    name="web"
+)

@@ -540,6 +540,21 @@ The roadmap describes the intended development direction. It does not imply that
 
 ---
 
+## Local data explorer
+
+Start the FastAPI application with:
+
+```bash
+uvicorn erl.api.app:app --reload
+```
+
+Open `http://127.0.0.1:8000/app/` to use the data explorer. After the first query, the
+interface discovers each dataset's dimensions from Eurostat metadata (for example,
+sex, age, unit, or seasonal adjustment). Those selections are applied consistently to
+the results table, chart, and CSV/XLSX/JSON downloads. Charts expose the horizontal
+dimension, comparison dimension, and suitable chart types; ambiguous combinations are
+not silently aggregated.
+
 # CONTRIBUTING
 
 Contributions to Economic Research Lab are welcome, including economic research, literature reviews, data analysis, statistical modelling, computational development, scientific documentation, testing, and technical improvements.
