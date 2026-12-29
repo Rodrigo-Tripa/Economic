@@ -1,5 +1,6 @@
-from pathlib import Path
 import json
+from pathlib import Path
+
 
 class Storage:
     def __init__(self, base_dir="data/raw/eurostat"):

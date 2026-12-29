@@ -1,5 +1,6 @@
-import httpx
 from urllib.parse import urljoin, urlparse
+
+import httpx
 
 
 class EurostatClient:

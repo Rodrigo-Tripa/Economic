@@ -1,6 +1,8 @@
-import pytest
 import httpx
+import pytest
+
 from erl.data.eurostat_client import EurostatClient
+
 
 @pytest.mark.parametrize("url", ["https://example.com", "https://example.com/", "https://example.com///"])
 def test_base_url_normalization(url):
@@ -56,21 +58,21 @@ def test_fetch_dataset_rejects_invalid_type(data_code):
 
     with pytest.raises(TypeError):
         client = EurostatClient("https://example.com")
-        data = client.fetch_dataset(data_code)
+        client.fetch_dataset(data_code)
         
 @pytest.mark.parametrize("data_code", ["../admin", "..", "dataset/test", "dataset\\test", "dataset?format=json", "dataset#section"])
 def test_fetch_dataset_rejects_invalid_value(data_code):
 
     with pytest.raises(ValueError):
         client = EurostatClient("https://example.com")
-        data = client.fetch_dataset(data_code)
+        client.fetch_dataset(data_code)
 
 @pytest.mark.parametrize("data_code", ["", " ", "   ", "\t"])
 def test_fetch_dataset_rejects_empty_code(data_code):
 
     with pytest.raises(ValueError):
         client = EurostatClient("https://example.com")
-        data = client.fetch_dataset(data_code)
+        client.fetch_dataset(data_code)
 
 def test_fetch_dataset_returns_json():
 

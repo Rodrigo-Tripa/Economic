@@ -1,9 +1,10 @@
-import pytest
 from unittest.mock import MagicMock
 
+import pytest
+
 from erl.data.eurostat_client import EurostatClient
-from erl.data.storage import Storage
 from erl.data.pipeline import DataPipeline
+from erl.data.storage import Storage
 
 DATA = {
     "dataset": "nama_10_gdp",
